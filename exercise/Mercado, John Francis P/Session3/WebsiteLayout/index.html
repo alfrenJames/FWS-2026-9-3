@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Layout Mock - Activity 2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Top Header Box -->
+    <header class="top-bar">
+        <div class="brand-box">Spotify</div>
+        <div class="search-box">What do you want to play?</div>
+        <nav class="top-nav-links">
+            <a href="#" class="nav-link">Premium</a>
+            <a href="#" class="nav-link">Support</a>
+            <a href="#" class="nav-link">Download</a>
+            <span class="nav-divider">|</span>
+            <a href="#" class="nav-link">Sign up</a>
+            <span class="login-pill">Log in</span>
+        </nav>
+    </header>
+
+    <!-- Main Workspace Box (Sidebar + Main Feed) -->
+    <div class="workspace">
+        <!-- Left Sidebar: Your Library -->
+        <aside class="sidebar">
+            <div class="library-card">
+                <div class="library-card-header">
+                    <h2 class="library-title">Your Library</h2>
+                    <div class="create-button">+ Create</div>
+                </div>
+
+                <div class="promo-box">
+                    <h3 class="promo-heading">Create your first playlist</h3>
+                    <p class="promo-text">It's easy, we'll help you</p>
+                    <div class="pill-btn">Create playlist</div>
+                </div>
+
+                <div class="promo-box">
+                    <h3 class="promo-heading">Let's find some podcasts to follow</h3>
+                    <p class="promo-text">We'll keep you updated on new episodes</p>
+                    <div class="pill-btn">Browse podcasts</div>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#" class="small-link">Legal</a>
+                    <a href="#" class="small-link">Safety &amp; Privacy Center</a>
+                    <a href="#" class="small-link">Privacy Policy</a>
+                    <a href="#" class="small-link">Cookies</a>
+                    <a href="#" class="small-link">About Ads</a>
+                    <a href="#" class="small-link">Accessibility</a>
+                </div>
+
+                <div class="language-pill">English</div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Trending Songs -->
+            <section class="section-box">
+                <div class="section-header">
+                    <h1 class="section-title">Trending songs</h1>
+                    <span class="show-all">Show all</span>
+                </div>
+
+                <div class="card-row">
+                    <div class="media-card">
+                        <div class="cover-box"></div>
+                        <div class="card-title">Alice</div>
+                        <div class="card-subtitle">GDEE</div>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="cover-box"></div>
+                        <div class="card-title">Babydoll</div>
+                        <div class="card-subtitle">Jamie Miller</div>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="cover-box"></div>
+                        <div class="card-title">Love is Blind</div>
+                        <div class="card-subtitle">CODE KUNST, Jung Kook</div>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="cover-box"></div>
+                        <div class="card-title">Perpekto</div>
+                        <div class="card-subtitle">Dong Abay</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Popular Artists -->
+            <section class="section-box">
+                <div class="section-header">
+                    <h2 class="section-title">Popular artists</h2>
+                    <span class="show-all">Show all</span>
+                </div>
+
+                <div class="card-row">
+                    <div class="media-card">
+                        <div class="artist-avatar"></div>
+                        <div class="card-title">Cup of Joe</div>
+                        <div class="card-subtitle">Artist</div>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="artist-avatar"></div>
+                        <div class="card-title">Earl Agustin</div>
+                        <div class="card-subtitle">Artist</div>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="artist-avatar"></div>
+                        <div class="card-title">NIKI</div>
+                        <div class="card-subtitle">Artist</div>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="artist-avatar"></div>
+                        <div class="card-title">Dionela</div>
+                        <div class="card-subtitle">Artist</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Popular Albums and Singles -->
+            <section class="section-box">
+                <div class="section-header">
+                    <h2 class="section-title">Popular albums and singles</h2>
+                    <span class="show-all">Show all</span>
+                </div>
+
+                <div class="card-row">
+                    <div class="media-card">
+                        <div class="cover-box"></div>
+                        <div class="card-title">the cure</div>
+                        <div class="card-subtitle">Olivia Rodrigo</div>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="cover-box"></div>
+                        <div class="card-title">Heather</div>
+                        <div class="card-subtitle">Conan Gray</div>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="cover-box"></div>
+                        <div class="card-title">Lover</div>
+                        <div class="card-subtitle">Taylor Swift</div>
+                    </div>
+
+                    <div class="media-card">
+                        <div class="cover-box"></div>
+                        <div class="card-title">Simula</div>
+                        <div class="card-subtitle">Artist / Album</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Bottom Logged-Out Preview Banner -->
+    <footer class="preview-banner">
+        <div class="banner-text-block">
+            <div class="banner-title">Preview of Spotify</div>
+            <div class="banner-subtitle">Sign up to get unlimited songs and podcasts with occasional ads. No credit card needed.</div>
+        </div>
+        <div class="banner-cta">Sign up free</div>
+    </footer>
+</body>
+
+</html>
