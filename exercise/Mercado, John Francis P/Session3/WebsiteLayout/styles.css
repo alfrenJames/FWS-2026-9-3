@@ -1,0 +1,278 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 0 84px 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+}
+
+/* Top Bar */
+.top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background-color: #000000;
+    border-bottom: 1px solid #282828;
+}
+
+.brand-box {
+    font-weight: bold;
+    font-size: 18px;
+    padding: 6px 12px;
+    border: 1px solid #404040;
+    border-radius: 16px;
+}
+
+.search-box {
+    width: 320px;
+    padding: 10px 16px;
+    background-color: #242424;
+    color: #b3b3b3;
+    border: 1px solid #383838;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.top-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.nav-link {
+    display: inline;
+    color: #b3b3b3;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-divider {
+    display: inline;
+    color: #535353;
+}
+
+.login-pill {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #000000;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Workspace Split */
+.workspace {
+    display: flex;
+    width: 100%;
+    padding: 12px;
+    gap: 12px;
+}
+
+.sidebar {
+    width: 26%;
+    min-width: 250px;
+}
+
+.library-card {
+    background-color: #181818;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.library-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.library-title {
+    margin: 0;
+    font-size: 18px;
+}
+
+.create-button {
+    display: inline-block;
+    background-color: #2a2a2a;
+    color: #ffffff;
+    border: 1px solid #3e3e3e;
+    border-radius: 20px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.promo-box {
+    background-color: #242424;
+    border: 1px solid #333333;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.promo-heading {
+    margin: 0 0 6px 0;
+    font-size: 15px;
+}
+
+.promo-text {
+    margin: 0 0 14px 0;
+    font-size: 13px;
+    color: #b3b3b3;
+}
+
+.pill-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 20px;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.footer-links {
+    margin-top: 24px;
+    margin-bottom: 16px;
+}
+
+.small-link {
+    display: inline;
+    color: #a7a7a7;
+    text-decoration: none;
+    font-size: 11px;
+    margin-right: 12px;
+}
+
+.language-pill {
+    display: inline-block;
+    border: 1px solid #727272;
+    border-radius: 20px;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Main Feed */
+.main-content {
+    width: 74%;
+    background-color: #181818;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    padding: 20px 24px;
+}
+
+.section-box {
+    margin-bottom: 32px;
+}
+
+.section-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    margin-bottom: 14px;
+}
+
+.section-title {
+    margin: 0;
+    font-size: 22px;
+}
+
+.show-all {
+    display: inline-block;
+    font-size: 13px;
+    color: #b3b3b3;
+    font-weight: bold;
+}
+
+.card-row {
+    display: block;
+}
+
+.media-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 175px;
+    background-color: #202020;
+    border: 1px solid #303030;
+    border-radius: 8px;
+    padding: 12px;
+    margin-right: 14px;
+    margin-bottom: 14px;
+}
+
+.cover-box {
+    width: 100%;
+    height: 148px;
+    background-color: #3a3a3a;
+    border: 1px solid #525252;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.artist-avatar {
+    width: 148px;
+    height: 148px;
+    background-color: #3a3a3a;
+    border: 1px solid #525252;
+    border-radius: 50%;
+    margin: 0 auto 12px auto;
+}
+
+.card-title {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.card-subtitle {
+    display: block;
+    font-size: 13px;
+    color: #b3b3b3;
+}
+
+/* Bottom Preview Banner */
+.preview-banner {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    background-color: #2b1d4a;
+    border-top: 1px solid #5c3fa3;
+}
+
+.banner-title {
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 2px;
+}
+
+.banner-subtitle {
+    font-size: 13px;
+    color: #e2daf5;
+}
+
+.banner-cta {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #000000;
+    border-radius: 20px;
+    padding: 10px 22px;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+}
