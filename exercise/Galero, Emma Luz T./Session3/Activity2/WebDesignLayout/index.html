@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Google</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="https://google.com">Gmail</a>
+      <a href="https://google.com">Images</a>
+      <a href="https://about.google" class="apps-btn" aria-label="Google apps">⋮⋮⋮</a>
+      <a href="https://google.com" class="sign-in-btn">Sign in</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="logo" aria-label="Google">
+      <span class="blue">G</span><span class="red">o</span><span class="yellow">o</span><span class="blue">g</span><span class="green">l</span><span class="red">e</span>
+    </div>
+
+    <!-- Native HTML form submits directly to Google without JS -->
+    <form action="https://google.com" method="GET" class="search-container">
+      <div class="search-box">
+        <span class="search-icon">🔍</span>
+        <input 
+          type="text" 
+          name="q" 
+          aria-label="Search" 
+          autocomplete="off" 
+          required
+        >
+        <!-- Native reset button clears the form without JS -->
+        <button type="reset" class="clear-btn" aria-label="Clear search">✕</button>
+      </div>
+
+      <div class="buttons">
+        <button type="submit">Google Search</button>
+        <button type="submit" name="btnI" value="1">I'm Feeling Lucky</button>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <div class="footer-left">
+        <a href="https://about.google">About</a>
+        <a href="https://google.com">Advertising</a>
+        <a href="https://google.com">Business</a>
+        <a href="https://google.com">How Search works</a>
+      </div>
+      <div class="footer-right">
+        <a href="https://google.com">Privacy</a>
+        <a href="https://google.com">Terms</a>
+        <a href="https://google.com">Settings</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
