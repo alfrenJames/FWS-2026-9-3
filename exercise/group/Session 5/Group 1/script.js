@@ -18,7 +18,7 @@ function toggleMenu() {
     );
 }
 
-// Toggle when the lechon is clicked
+// Toggle when button is clicked
 menuToggle.addEventListener("click", toggleMenu);
 
 // Close the menu when a navigation link is selected
@@ -41,19 +41,4 @@ document.addEventListener("keydown", function (event) {
         menuToggle.setAttribute("aria-expanded", "false");
         menuToggle.setAttribute("aria-label", "Open navigation menu");
     }
-});
-
-// Demo interaction for the Add to Cart buttons
-document.querySelectorAll(".add-btn").forEach(function (button) {
-    button.addEventListener("click", function () {
-        const originalText = "Add to Cart";
-
-        button.textContent = "Added ✓";
-        button.disabled = true;
-
-        setTimeout(function () {
-            button.textContent = originalText;
-            button.disabled = false;
-        }, 1200);
-    });
 });
