@@ -1,25 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="For the best dining experience in the Philippines, visit us at the House of Lechon where you can savor the delicious flavors of Filipino and Cebuano cuisine heritage dishes in a vibrant yet casual ambiance that warmly welcomes you, solo or with a group.">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
-    <title>House of Lechon | ✿ Michelin Selected Restaurant in Cebu</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=League+Gothic&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <title>Bahay Litsunan</title>
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
 <body>
-     <!-- Navigation -->
-    <header class="navbar">
-        <a href="#home" class="logo">
-            <span class="logo-icon">🐷</span>
-            <span class="league-gothic-custom">HOUSE OF LECHON</span>
+    <!-- Navigation -->
+     <header class="navbar">
+        <a href="#hero" class="logo">
+            <img src="images/logo.png" alt="Logo" class="logo-image">
         </a>
+
         <button
             class="menu-toggle"
             id="menuToggle"
@@ -31,414 +26,125 @@
             <span></span>
             <span></span>
         </button>
+
         <nav class="nav-links" id="navLinks">
-            <a href="#home">Home</a>
-            <a href="#menu">Menu</a>
-            <a href="#about">About Us</a>
+            <a href="#hero">Home</a>
+            <a href="#menu">Our Menu</a>
+            <a href="#footer">About Us</a>
             <a href="#menu" class="nav-order">Order Now</a>
         </nav>
     </header>
-    
-    <main>
-        <!-- Hero Section -->
-        <section class="hero" id="home">
-            <div class="hero-content">
+
+<main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
                 <p class="eyebrow">FROM OUR FIRE TO YOUR TABLE</p>
+                <h1>CRISPY GOODNESS,<br> GREATER CELEBRATIONS.</h1>
+                <p class ="hero-description">Slow-roasted over real charcoal.<br>
+                    Made for everyday cravings and days worth celebrating</p>
+                <a href="#menu" class="hero-button">Explore our menu</a>
+        </div>
+        <div class="hero-image">
+            <img src="https://www.executivegourmet.ph/wp-content/uploads/2026/04/lechon.webp" alt="Whole lechon on a platter" class="hero-img">
+        </div>
+    </section>
 
-                <h1 class="league-gothic-custom">
-                    CRISPY GOODNESS,<br>
-                    GREATER CELEBRATIONS.
-                </h1>
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <div class="menu-content">
+            <h2>Our Bestsellers</h2>
+            <p>Your next good meal.</p>
+        </div>
 
-                <p class="hero-description">
-                    Slow-roasted over real charcoal.<br>
-                    Made for everyday cravings and days worth celebrating.
-                </p>
+        <div class="menu-grid">
+            <div class="menu-item">
 
-                <a href="#menu" class="btn">Explore the menu</a>
+                <article class="lechon-card">
+                    <div class="lechon-card-image">
+                        <img
+                        src="https://nutriscan.app/calories-nutrition/images/lechon-527ad.webp"
+                        alt="Lechon" class="menu-item-image"
+                        loading="lazy">
+                    </div>
+                    <div class="lechon-card-content">
+                        <h3>Lechon</h3>
+                        <p>Slow-roasted over real charcoal for that perfect crispy skin and tender meat.</p>
+                        <div class="lechon-card-price">
+                            <span class="price">₱5,000.00</span>
+                            <button class="add-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </article> 
             </div>
 
-            <div class="hero-image">
-                <img
-                     src="images/hol.png"
-                    alt="Juicy Carcar-style lechon with crispy skin"
-                    style="width: 650px; height: 350px"
-                >
+            <div class="menu-item">
+                <article class="lechon-card">
+                    <div class="lechon-card-image">
+                        <img
+                        src="https://amiablefoods.com/wp-content/uploads/lechon-pork-belly-close2-810-x-810-700x700.jpg"
+                        alt="Lechon Belly" class="menu-item-image"
+                        loading="lazy">
+                    </div>  
+                    <div class="lechon-card-content">
+                        <h3>Lechon Belly</h3>
+                        <p>Succulent lechon belly with a perfect balance of crispy skin and juicy meat.</p>
+                        <div class="lechon-card-price">
+                            <span class="price">₱650.00</span>
+                            <button class="add-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
             </div>
-        </section>
 
-        <!-- Menu Section -->
-        <section class="menu-section" id="menu">
-            <div class="section-heading">
-                <h2 class="league-gothic-custom">OUR BESTSELLERS</h2>
-                <p>Your next good meal.</p>
+            <div class="menu-item">
+                <article class="lechon-card">
+                    <div class="lechon-card-content">
+                        <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWhH_KNFq49NGXS29C-uONgidVAVSFg8s0UJ_4expUjdITLnK2jwdwFYc&s=10"
+                        alt="Lechon Kawali" class="menu-item-image"
+                        loading="lazy">
+                        <h3>Lechon Kawali</h3>
+                        <p>Crispy fried pork belly, seasoned to perfection for a delightful crunch.</p>
+                        <div class="lechon-card-price">
+                            <span class="price">₱800.00</span>
+                            <button class="add-button">Add to Cart</button>
+                        </div>
+                    </div>
+                </article>
             </div>
+        </div>
+    </section>
 
-            <div class="menu-grid">
-
-                  <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/carcar-style-lechon.jpg"
-                            alt="Lechon kawali"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom" id="menu-item">CARCAR-STYLE LECHON
-                        <span class="price">₱299</span></h2>
-                        <p>The signature crispy skin • juicy meat</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/spicy-lechon.jpg"
-                            alt="Hot & Spicy lechon"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">SPICY LECHON
-                        <span class="price">₱400</span></h2>
-                        <p>A fiery variation -- "absolutely superb"</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/lechon-sisig.jpg"
-                            alt="Lechon sisig"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">LECHON SISIG
-                        <span class="price">₱299</span></h2>
-                        <p>Diced lechon • sizzling • bold seasoning</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/chorizo.jpg"
-                            alt="Chorizo"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">CHORIZO
-                        <span class="price">₱299</span></h2>
-                        <p>Herb-filled sausage • burst of bold flavor</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/puso-rice.jpg"
-                            alt="Puso rice"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">PUSO RICE
-                        <span class="price">₱299</span></h2>
-                        <p>Coconut-leaf wrapped • the proper pairing</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/chicharon-bulaklak.jpg"
-                            alt="Chicharon bulaklak"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">CHICHARON BULAKLAK
-                        <span class="price">₱299</span></h2>
-                        <p>Crispy fried pork innards -- guilty pleasure</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/crispy-kangkong.jpeg"
-                            alt="Crispy kangkong"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">CRISPY KANGKONG
-                        <span class="price">₱199</span></h2>
-                        <p>Deep-fried water spinach • light crunch</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/cebu-express.jpeg"
-                            alt="Cebu express"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">CEBU EXPRESS
-                        <span class="price">₱299</span></h2>
-                        <p>Spicy coconut milk • shrimp paste • pork</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/pancit.jpg"
-                            alt="Pancit"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">PANCIT
-                        <span class="price">₱299</span></h2>
-                        <p>Classic Filipino noodles • super too</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/kinilaw.jpg"
-                            alt="Kinilaw"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">KINILAW
-                        <span class="price">₱299</span></h2>
-                        <p>Fresh raw fish salad • Cebuano classic</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/halo-halo.jpg"
-                            alt="Halo-halo"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">HALO-HALO
-                        <span class="price">₱299</span></h2>
-                        <p>Shaved ice • leche flan • sweetened fruits</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/mango-sticky-rice.jpg"
-                            alt="Mango sticky rice"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">MANGO STICKY RICE
-                        <span class="price">₱299</span></h2>
-                        <p>Ripe mangoes • coconut-scented rice</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/puto-bumbong-cheesecake.jpg"
-                            alt="Puto bumbong"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">PUTO BUMBONG CHEESECAKE
-                        <span class="price">₱299</span></h2>
-                        <p>Filipino holiday fusion dessert</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/mango-shake.jpg"
-                            alt="Mango smoothie"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">MANGO SMOOTHIE
-                        <span class="price">₱299</span></h2>
-                        <p>Refreshing -- noted as a favorite</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="lechon-card">
-                    <div class="card-image">
-                        <img
-                            src="images/buko-juice.jpg"
-                            alt="Buko juice"
-                            style="width: 100%; height:500px"
-                            loading="lazy"
-                        >
-                    </div>
-                    <div class="card-content">
-                        <h2 class="league-gothic-custom">BUKO JUICE
-                        <span class="price">₱299</span></h2>
-                        <p>Fresh young coconut • local touch</p>
-                        <div class="card-bottom">
-                            <button class="btn add-btn" id="btn-addtocart" type="button">
-                                Add to Cart
-                            </button>
-                        </div>
-                    </div>
-                </article>
-            </div><br><br><br><br><br>
-            
-            <p>Roasted fresh daily. Available from 10AM until sold out.</p>
-        </section>
-
-        <!-- About / Benefits -->
-        <section class="benefits" id="about">
-            <a href="#home" class="logo">
-                <span class="logo-icon">🐷</span>
-                <span>HOUSE OF LECHON</span>
+    <!-- Footer Section -->
+    <footer id="footer" class="footer-section">
+        <div class="footer-content">
+            <a href="#hero" class="footer-logo-link">
+                <img src="images/logo.png" alt="Logo" class="footer-logo">
             </a>
-            <div class="benefit">
-                <span class="benefit-icon">𓌉◯𓇋</span>
-                <div>
-                    <h2 class="league-gothic-custom">VISIT US:</h2>
-                    <p>Acacia St., Camputhaw, Archbishop Ave., Cebu City</p>
-                </div>
+            <div class="address">
+                <p>123 Main Street</p>
+                <p>Mandaue City</p>
+                <p>Cebu</p>
             </div>
-
-            <div class="benefit">
-                <span class="benefit-icon">⏱</span>
-                <div>
-                    <h2 class="league-gothic-custom">BUSINESS HOURS::</h2>
-                    <p>Monday - Sunday<br>10AM - 9PM or until sold out</p>
-                </div>
+            <div class="opening-hours">
+                <p>Thursday - Sunday</p>
+                <p>10 AM to 6 PM, or until sold out</p>
             </div>
-
-            <div class="benefit">
-                <span class="benefit-icon">☏</span>
-                <div>
-                    <h2 class="league-gothic-custom">CONTACT US:</h2>
-                    <p>0916 662 0163  acaciahouseoflechon@gmail.com</p>
-                </div>
+            <div class="contact">
+                <p>(123) 456-7890</p>
+                <p>info@bahaylitsunan.com</p>
             </div>
-
-            <span></span>
-
-        </section>
-    </main>
-    
-    <!-- Footer -->
-    <footer id="contact">
-        <p>© 2026 House of Lechon. A taste of tradition.</p>
+            <div class="footer-bottom">
+                <p>©2026 Bahay Litsunan. A taste of Tradition.</p>
+            </div>
+            <div class="home-link">
+                <a href="#hero" >⬆ Back to top</a>
+                
+            </div>
+        </div>
     </footer>
-     <!-- Back to top button -->
-    <a href="#home" class="back-to-top" aria-label="Back to top">
-        ↑
-    </a>
-    
+
+</main>
 </body>
 </html>
